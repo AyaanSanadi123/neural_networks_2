@@ -17,6 +17,7 @@ matrix* mat_mul(matrix* A, matrix* B){
         printf("The matrices shapes dont match, %d != %d",A->cols,B->rows);
         return NULL;
     }
+    
 
     // create the output matrix 
     matrix* c = create_matrix(A->rows,B->cols);
@@ -26,7 +27,11 @@ matrix* mat_mul(matrix* A, matrix* B){
         for (int j = 0; j < B->cols; j++) // pick a col in B
         {
             double sum = 0.0;
-            
+            for(int k = 0; k < A->cols;k++) // this loop goes over a row in A and column in B
+            {
+                // here we need to find the index of A and B 
+                sum += 
+            }
         }
         
     }
